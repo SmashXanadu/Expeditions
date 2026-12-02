@@ -26,6 +26,7 @@ permalink: /UnchartedWaters/Locations/
 - **[The Hollow Berg]({{site.baseurl}}/UnchartedWaters/Locations/TheHollowBerg/#the-hollow-berg)**
 - **[Hollow Crown]({{site.baseurl}}/UnchartedWaters/Locations/HollowCrown/#hollow-crown)**
 - **[Hushwater]({{site.baseurl}}/UnchartedWaters/Locations/Hushwater/#hushwater)**
+- **[Izara]({{site.baseurl}}/UnchartedWaters/Locations/Izara/#izara)**
 - **[The Kelpmaze]({{site.baseurl}}/UnchartedWaters/Locations/TheKelpmaze/#the-kelpmaze)**
 - **[Maw of the Deep One]({{site.baseurl}}/UnchartedWaters/Locations/MawOfTheDeepOne/#maw-of-the-deep-one)**
 - **[The Pale Wardens]({{site.baseurl}}/UnchartedWaters/Locations/ThePaleWardens/#the-pale-wardens)**

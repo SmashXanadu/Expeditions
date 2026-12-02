@@ -23,7 +23,7 @@ param(
     [string]$OutDir = '',
     [int]$Copies    = 1,
     [int]$BleedPx   = 9,        # 0.03" of art beyond the cut line
-    [int]$GapPx     = 12,       # space between neighbouring bleed edges
+    [int]$GapPx     = 60,       # space between neighbouring bleed edges (0.2", scissor room)
     [int]$MarginPx  = 75,       # 0.25" page margin
     [double]$TextY = 0.70,        # text centre, as fraction of hex height (top ~0.34, bottom ~0.70)
     [double]$StrokeK = 0.28,    # text stroke width as a fraction of font size
